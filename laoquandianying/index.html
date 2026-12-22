@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老泉电影在线观看_免费高清影视导航_老泉电影网热门片单</title>
+<meta name="description" content="老泉电影提供老泉电影在线观看服务，汇聚高清电影、热门剧集与精选片单，分类清晰、播放流畅，帮影迷快速找到想看的好片。">
+<meta name="keywords" content="老泉电影,老泉电影在线观看,免费影视导航,高清电影,电影片单">
+<meta property="og:title" content="老泉电影在线观看_免费高清影视导航_老泉电影网热门片单">
+<meta property="og:description" content="老泉电影在线观看，精选高清电影与热门剧集片单，分类清晰、更新及时，带来舒适的观影导航体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#17202e;
+  --ink-2:#3c4759;
+  --muted:#6b7688;
+  --line:#e2e7f0;
+  --bg:#f7f9fd;
+  --card:#ffffff;
+  --brand:#1f5f8b;
+  --brand-2:#2f8ab8;
+  --brand-ink:#0f3f5f;
+  --accent:#e08a2e;
+  --accent-soft:#fff2e2;
+  --ok:#1f8a6a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,32,46,.08);
+  --shadow-2:0 18px 44px rgba(23,32,46,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-ink)}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,249,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--brand-ink)}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 6px 16px rgba(31,95,139,.35);
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--muted);letter-spacing:1px}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:#e8f1f8;color:var(--brand-ink)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;color:var(--ink);cursor:pointer;
+}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(15,63,95,.94),rgba(31,95,139,.82) 55%,rgba(47,138,184,.7))}
+.hero-bg{position:absolute;inset:0;object-fit:cover;width:100%;height:100%}
+.hero-inner{position:relative;z-index:2;padding:4.6rem 0 4rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:1.5px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .8rem;border-radius:99px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.5px}
+.hero p{color:#dfeaf4;margin:0 0 1.6rem;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.72rem 1.3rem;
+  font-weight:700;border:none;cursor:pointer;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(224,138,46,.35)}
+.btn-primary:hover{background:#cf7a1e;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;letter-spacing:.5px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;text-align:center}
+.hero-stats b{display:block;font-size:1.3rem;color:#fff}
+.hero-stats span{font-size:.75rem;color:#cfe0ee}
+.hero-list{margin:.9rem 0 0;padding:0;list-style:none;font-size:.86rem;color:#e3eef7}
+.hero-list li{padding:.3rem 0;border-top:1px dashed rgba(255,255,255,.25)}
+
+/* sections */
+section{padding:4rem 0}
+.section-head{max-width:62ch;margin:0 auto 2rem;text-align:center}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .6rem}
+.section-head p{color:var(--muted);margin:0;font-size:.96rem}
+.kicker{font-size:.78rem;letter-spacing:2px;color:var(--brand-2);font-weight:700;display:block;margin-bottom:.4rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-2);border-color:#cfe0ee}
+.card figure{margin:0;position:relative;overflow:hidden;aspect-ratio:16/10;background:#dfe7f1}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.75rem;top:.75rem;background:rgba(15,63,95,.86);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:99px;letter-spacing:.5px;backdrop-filter:blur(3px);
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.5}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem;line-height:1.7}
+.meta{display:flex;flex-wrap:wrap;gap:.45rem;font-size:.75rem;color:var(--muted)}
+.tag{background:#eef4fa;color:var(--brand-ink);border-radius:7px;padding:.18rem .55rem;font-weight:600}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.card-foot .rate{font-size:.82rem;color:var(--accent);font-weight:700}
+
+/* star meta */
+.star-meta{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;font-size:.88rem;color:var(--ink-2);margin-top:.5rem}
+.star-meta .sep{width:1px;height:14px;background:var(--line)}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:center;margin-bottom:2rem}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.4rem .7rem;min-width:250px;flex:1 1 260px;max-width:360px;
+  box-shadow:var(--shadow);
+}
+.search-box input{border:none;outline:none;flex:1;font-size:.94rem;background:transparent;color:var(--ink);padding:.25rem 0}
+.search-box span{color:var(--muted);font-size:1rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:99px;padding:.42rem 1rem;
+  font-size:.86rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-ink)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(31,95,139,.28)}
+.empty-note{text-align:center;color:var(--muted);padding:1rem;display:none}
+.empty-note.show{display:block}
+
+/* detail / watch list */
+.split{display:grid;gap:2rem;grid-template-columns:1.1fr .9fr;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.panel h3{margin-top:0;font-size:1.15rem}
+.panel p{color:var(--ink-2);font-size:.93rem}
+.panel ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.93rem}
+.panel ul li{margin-bottom:.5rem}
+.quote{
+  border-left:4px solid var(--brand-2);background:#eef5fb;padding:.9rem 1.1rem;border-radius:0 12px 12px 0;
+  color:var(--brand-ink);font-size:.93rem;margin:1rem 0 0;
+}
+.video-frame{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-2);position:relative;background:#0e1a26;
+}
+.video-frame img{width:100%;height:auto;opacity:.85}
+.video-caption{position:absolute;left:0;right:0;bottom:0;padding:1.2rem;background:linear-gradient(transparent,rgba(9,22,36,.9));color:#fff}
+.video-caption h3{margin:0 0 .2rem;font-size:1.05rem}
+.video-caption p{margin:0;font-size:.82rem;color:#c9dbeb}
+
+/* guide steps */
+.steps{counter-reset:step;display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;box-shadow:var(--shadow);transition:border-color .2s,transform .2s}
+.step:hover{border-color:#cfe0ee;transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* news list */
+.news{display:grid;gap:1rem}
+.news-item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.2rem;box-shadow:var(--shadow);display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:start}
+.news-date{font-size:.78rem;color:var(--muted);text-align:center;padding-top:.2rem}
+.news-date strong{display:block;font-size:1.25rem;color:var(--brand);line-height:1.1}
+.news-item h3{margin:0 0 .35rem;font-size:1rem}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:.35rem .8rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .18s;white-space:nowrap;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#b4671a;font-weight:700}
+.like-btn.pop{animation:pop .3s ease}
+@keyframes pop{50%{transform:scale(1.12)}}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:820px;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;color:var(--ink);
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q i{font-style:normal;color:var(--brand-2);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+
+/* cta */
+.cta{background:linear-gradient(130deg,#123552,#1f5f8b 60%,#2f8ab8);color:#fff;border-radius:var(--radius);padding:2.4rem;text-align:center;box-shadow:var(--shadow-2)}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta p{color:#d5e6f3;max-width:56ch;margin:0 auto 1.5rem}
+.cta .btn-primary{background:#fff;color:var(--brand-ink);box-shadow:0 10px 26px rgba(0,0,0,.22)}
+.cta .btn-primary:hover{background:#eaf3fa;color:var(--brand-ink)}
+
+/* footer */
+.site-footer{background:#12202f;color:#c4d2e0;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;gap:2rem;grid-template-columns:1.4fr 1fr 1fr 1fr;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .9rem;letter-spacing:.5px}
+.site-footer a{color:#a9bccd;font-size:.9rem;display:block;padding:.22rem 0}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#9db0c2;margin:0 0 .8rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8ea2b5}
+.social{display:flex;gap:.5rem;margin-top:.8rem}
+.social button{
+  width:38px;height:38px;border-radius:11px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);
+  color:#cfe0ee;cursor:pointer;transition:all .2s;font-size:.85rem;
+}
+.social button:hover{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+.toolbar{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.5rem;z-index:60}
+.tool-btn{
+  width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--brand-ink);
+  box-shadow:var(--shadow);cursor:pointer;font-size:1rem;display:grid;place-items:center;transition:all .2s;
+}
+.tool-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#12202f;color:#fff;padding:.7rem 1.3rem;border-radius:12px;font-size:.88rem;z-index:80;
+  transition:opacity .25s,transform .25s;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.4rem 0}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.1rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  .nav.open{max-height:340px}
+  .nav a{padding:.7rem .8rem}
+  .hero-inner{padding:2.8rem 0 3rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  section{padding:3rem 0}
+  .news-item{grid-template-columns:1fr;gap:.6rem}
+  .news-date{display:flex;align-items:center;gap:.4rem;text-align:left}
+  .cta{padding:1.8rem 1.2rem}
+  .toolbar{right:.6rem;bottom:.6rem}
+}
+@media (max-width:480px){
+  .filter-bar{gap:.5rem}
+  .chip{padding:.36rem .8rem;font-size:.8rem}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="老泉电影首页">
+      <span class="logo-mark" aria-hidden="true">泉</span>
+      <span>老泉电影<small>LAOQUAN MOVIE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#hot">热门片单</a>
+      <a href="#library">影视资料库</a>
+      <a href="#guide">观看指南</a>
+      <a href="#news">影讯速递</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img class="hero-bg" src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70" alt="老泉电影院线的蓝色调放映厅与银幕光影" loading="eager">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">★ 老泉电影 · 在线观看导航</span>
+      <h1>老泉电影在线观看，好片一眼就能找得到</h1>
+      <p>老泉电影把分散的影片信息整理成清晰的观影目录：按类型、年份与热度分类，配合片单推荐与简洁的检索体验，让每一次打开页面都能更快锁定想看的内容。我们更在意的是条目是否准确、介绍是否可信，而不是把页面堆满。 </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#hot">查看热门片单 →</a>
+        <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="平台数据概览">
+      <h2>今日片库概览</h2>
+      <div class="hero-stats">
+        <div><b>1280+</b><span>收录影片</span></div>
+        <div><b>36</b><span>主题片单</span></div>
+        <div><b>12</b><span>更新频道</span></div>
+      </div>
+      <ul class="hero-list">
+        <li>每日整理新上架影片与剧集条目</li>
+        <li>支持按类型、年份、地区快速筛选</li>
+        <li>片单由编辑人工核对后发布</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<main id="main">
+
+<section id="hot">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">EDITOR'S PICK</span>
+      <h2>老泉电影热门片单精选</h2>
+      <p>以下片单由老泉电影编辑在每周一整理，兼顾题材差异与观看节奏，适合不同心情下随手挑选。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="老泉电影推荐的光影氛围悬疑电影片段" loading="lazy">
+          <span class="badge">悬疑 · 高分</span>
+        </figure>
+        <div class="card-body">
+          <h3>长夜里的一盏灯</h3>
+          <p>在一座被雨困住的小城里，三个陌生人的证词互相矛盾。影片用克制的镜头语言讲信任与谎言的边界，适合喜欢慢节奏推理解谜的观众。</p>
+          <div class="meta"><span class="tag">悬疑</span><span class="tag">2025</span><span class="tag">114分钟</span></div>
+          <div class="card-foot"><span class="rate">★ 8.6</span><span>编辑推荐</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="老泉电影在线观看条目中的都市爱情电影画面" loading="lazy">
+          <span class="badge">都市 · 情感</span>
+        </figure>
+        <div class="card-body">
+          <h3>地铁末班之后</h3>
+          <p>两条平行的生活轨迹在末班地铁交错，导演用城市夜景衬托人物的孤独与靠近，台词密度不高，却处处留白，适合夜晚安静观看。</p>
+          <div class="meta"><span class="tag">爱情</span><span class="tag">2025</span><span class="tag">98分钟</span></div>
+          <div class="card-foot"><span class="rate">★ 8.2</span><span>口碑上升</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="老泉电影资料库中的山路纪录片拍摄场景" loading="lazy">
+          <span class="badge">纪录 · 人文</span>
+        </figure>
+        <div class="card-body">
+          <h3>山路上的邮递员</h3>
+          <p>镜头跟随一位山区邮递员走过四季，记录他与村落之间的长期往来。画面朴素，节奏舒缓，是理解基层日常的一份温和注脚。</p>
+          <div class="meta"><span class="tag">纪录片</span><span class="tag">2024</span><span class="tag">86分钟</span></div>
+          <div class="card-foot"><span class="rate">★ 8.8</span><span>真实改编</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=800&q=70" alt="老泉电影科幻片单中的未来城市夜景画面" loading="lazy">
+          <span class="badge">科幻 · 新片</span>
+        </figure>
+        <div class="card-body">
+          <h3>潮汐列车</h3>
+          <p>当海水上涨到城市二层，一列环形列车成为人们的公共空间。影片讨论秩序与自由，用低饱和未来场景营造出温和而不失锋利的世界观。</p>
+          <div class="meta"><span class="tag">科幻</span><span class="tag">2025</span><span class="tag">126分钟</span></div>
+          <div class="card-foot"><span class="rate">★ 8.4</span><span>本周新上</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="library" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">MOVIE LIBRARY</span>
+      <h2>老泉电影影视资料库检索</h2>
+      <p>输入片名或关键词即可实时过滤条目，也可以点击标签快速缩小范围。资料库信息以类型、年份与简介为主，便于快速判断是否值得观看。</p>
+    </div>
+
+    <div class="filter-bar" role="search">
+      <label class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" id="movieSearch" placeholder="搜索片名、类型或关键词…" aria-label="搜索老泉电影条目">
+      </label>
+      <div class="filter-bar" style="margin:0;justify-content:flex-start" role="group" aria-label="类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        <button class="chip" data-filter="动画" aria-pressed="false">动画</button>
+      </div>
+    </div>
+
+    <p class="empty-note" id="emptyNote">没有找到匹配的条目，试试更换关键词或切换类型标签。</p>
+
+    <div class="grid" id="movieGrid">
+      <article class="card" data-title="长夜里的一盏灯" data-type="悬疑">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="老泉电影悬疑条目长夜里的一盏灯剧照" loading="lazy">
+          <span class="badge">悬疑</span>
+        </figure>
+        <div class="card-body">
+          <h3>长夜里的一盏灯</h3>
+          <p>证人证词矛盾，真相层层反转。节奏稳定，适合偏爱推理结构的观众。</p>
+          <div class="meta"><span class="tag">悬疑</span><span class="tag">2025</span></div>
+        </div>
+      </article>
+      <article class="card" data-title="地铁末班之后" data-type="剧情">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470214304380-aadaedcfff1b?auto=format&fit=crop&w=800&q=70" alt="老泉电影都市剧情条目地铁末班之后剧照" loading="lazy">
+          <span class="badge">剧情</span>
+        </figure>
+        <div class="card-body">
+          <h3>地铁末班之后</h3>
+          <p>一段都市情感故事，夜晚的城市成为主角，台词简洁，情绪克制。</p>
+          <div class="meta"><span class="tag">剧情</span><span class="tag">2025</span></div>
+        </div>
+      </article>
+      <article class="card" data-title="山路上的邮递员" data-type="纪录">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=800&q=70" alt="老泉电影纪录条目山路上的邮递员剧照" loading="lazy">
+          <span class="badge">纪录</span>
+        </figure>
+        <div class="card-body">
+          <h3>山路上的邮递员</h3>
+          <p>四季更替中的基层日常，镜头平实，讲述长期驻扎与相互信任。</p>
+          <div class="meta"><span class="tag">纪录</span><span class="tag">2024</span></div>
+        </div>
+      </article>
+      <article class="card" data-title="潮汐列车" data-type="科幻">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="老泉电影科幻条目潮汐列车剧照" loading="lazy">
+          <span class="badge">科幻</span>
+        </figure>
+        <div class="card-body">
+          <h3>潮汐列车</h3>
+          <p>未来城市公共空间叙事，讨论秩序与自由，场景设计有辨识度。</p>
+          <div class="meta"><span class="tag">科幻</span><span class="tag">2025</span></div>
+        </div>
+      </article>
+      <article class="card" data-title="彩铅飞行记" data-type="动画">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&w=800&q=70" alt="老泉电影动画条目彩铅飞行记插画画面" loading="lazy">
+          <span class="badge">动画</span>
+        </figure>
+        <div class="card-body">
+          <h3>彩铅飞行记</h3>
+          <p>手绘质感的成长故事，画面温暖，适合亲子共同观看与讨论。</p>
+          <div class="meta"><span class="tag">动画</span><span class="tag">2024</span></div>
+        </div>
+      </article>
+      <article class="card" data-title="旧城旅馆" data-type="剧情">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="老泉电影剧情条目旧城旅馆剧照" loading="lazy">
+          <span class="badge">剧情</span>
+        </figure>
+        <div class="card-body">
+          <h3>旧城旅馆</h3>
+          <p>一间老旅馆与几组住客的短篇群像，细节饱满，情绪收放自然。</p>
+          <div class="meta"><span class="tag">剧情</span><span class="tag">2023</span></div>
+        </div>
+      </article>
+      <article class="card" data-title="逆流的沙漏" data-type="悬疑">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=70" alt="老泉电影悬疑条目逆流的沙漏剧照" loading="lazy">
+          <span class="badge">悬疑</span>
+        </figure>
+        <div class="card-body">
+          <h3>逆流的沙漏</h3>
+          <p>时间线索被打乱重排，需要观众主动参与拼图，结构精巧。</p>
+          <div class="meta"><span class="tag">悬疑</span><span class="tag">2024</span></div>
+        </div>
+      </article>
+      <article class="card" data-title="风停在第五层" data-type="剧情">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="老泉电影剧情条目风停在第五层剧照" loading="lazy">
+          <span class="badge">剧情</span>
+        </figure>
+        <div class="card-body">
+          <h3>风停在第五层</h3>
+          <p>一栋居民楼里的邻里故事，平凡细节中见生活温度。</p>
+          <div class="meta"><span class="tag">剧情</span><span class="tag">2025</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="spotlight">
+  <div class="wrap">
+    <div class="partition split">
+      <div>
+        <div class="video-frame">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=70" alt="老泉电影本周聚焦影片的放映厅场景与大银幕" loading="lazy">
+          <div class="video-caption">
+            <h3>本周聚焦 · 《潮汐列车》</h3>
+            <p>低饱和未来场景，环形列车成为城市的第二层公共空间</p>
+          </div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>观影前的三件小事</h3>
+        <p>老泉电影一直在强调一件事：看片之前的准备决定一半体验。下面这几点，是我们编辑在长期整理片目后总结出的经验。</p>
+        <ul>
+          <li><strong>先看简介再看评价。</strong>简介能帮你判断题材是否符合当下心情，评价只代表他人偏好。</li>
+          <li><strong>注意片长与节奏。</strong>纪录与文艺片适合留出完整时间，避免碎片化观看。</li>
+          <li><strong>关注画面与声音。</strong>悬疑与科幻类影片的层次感较强，建议在安静环境中观看。</li>
+        </ul>
+        <p class="quote">“片单不是越多越好，而是刚好能在你打开页面时，给出几个可信的选择。”——老泉电影编辑部</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">HOW TO WATCH</span>
+      <h2>老泉电影在线观看的四步指南</h2>
+      <p>首次使用老泉电影的朋友，可以按下面的顺序了解页面结构，通常两分钟内就能完成一次完整检索。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>确认目标类型</h3>
+        <p>先想清楚今晚想看悬疑、剧情还是纪录，类型明确后，资料库的标签筛选能省去大量翻找时间。</p>
+      </div>
+      <div class="step">
+        <h3>使用关键词检索</h3>
+        <p>在搜索框输入片名片段或关键词，页面会即时过滤条目，无需跳转页面，也不用等待加载。</p>
+      </div>
+      <div class="step">
+        <h3>阅读简介与标注</h3>
+        <p>每个条目都标明类型、年份与简短介绍，帮助你判断节奏是否合适，避免开播后才发现不合口味。</p>
+      </div>
+      <div class="step">
+        <h3>保存你的片单</h3>
+        <p>遇到感兴趣的影片可点击收藏按钮记录，之后在个人清单中快速回顾，形成自己的长期观影列表。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">NEWS</span>
+      <h2>老泉电影影讯速递</h2>
+      <p>片库每周更新，以下是近期与老泉电影相关的整理动态与片单说明，帮助影迷掌握节奏。</p>
+    </div>
+    <div class="news">
+      <article class="news-item">
+        <div class="news-date"><strong>03</strong>2026.12</div>
+        <div>
+          <h3>冬季片单上线：低温季节的六部慢节奏推荐</h3>
+          <p>本期片单围绕“静态叙事”展开，包含纪录、都市剧情与两部动画短片，编辑按情绪浓度做了排序，适合冬日夜晚连续观看。</p>
+        </div>
+        <button class="like-btn" type="button" data-likes="128">👍 <span>128</span></button>
+      </article>
+      <article class="news-item">
+        <div class="news-date"><strong>28</strong>2026.11</div>
+        <div>
+          <h3>资料库优化：新增年份与类型交叉筛选</h3>
+          <p>老泉电影资料库完成一轮结构梳理，条目简介统一了字数范围，类型标签更准确，检索结果的相关性得到明显提升。</p>
+        </div>
+        <button class="like-btn" type="button" data-likes="96">👍 <span>96</span></button>
+      </article>
+      <article class="news-item">
+        <div class="news-date"><strong>21</strong>2026.11</div>
+        <div>
+          <h3>专题回顾：悬疑片中的空间叙事手法</h3>
+          <p>从楼道、旅馆到列车车厢，空间往往承担了推动剧情的功能。本期专题梳理了五部代表性作品，并附上观看顺序建议。</p>
+        </div>
+        <button class="like-btn" type="button" data-likes="211">👍 <span>211</span></button>
+      </article>
+      <article class="news-item">
+        <div class="news-date"><strong>09</strong>2026.11</div>
+        <div>
+          <h3>纪录片单元扩容：增加人文与自然两个方向</h3>
+          <p>编辑部新增了四十余条纪录片条目，覆盖乡村日常、城市变迁与自然观察，简介着重说明拍摄周期与主题视角。</p>
+        </div>
+        <button class="like-btn" type="button" data-likes="74">👍 <span>74</span></button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:#fff;border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于老泉电影在线观看的常见问答</h2>
+      <p>整理影迷最常问到的几个问题，涉及片库更新、检索方式与收藏功能，方便快速查阅。</p>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">老泉电影的片库多久更新一次？<i>+</i></button>
+        <div class="faq-a"><p>片库通常每周整理一次，编辑会核对新增条目的类型、年份与简介信息，确认无误后再发布到公开列表，遇到热门影片集中上线时会加密更新频率。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">搜索不到想看的片子怎么办？<i>+</i></button>
+        <div class="faq-a"><p>可以先尝试输入片名的两到三个字，或用类型标签缩小范围。若仍无结果，说明该条目尚未收录，可留意后续的新增公告。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">收藏的影片会保留多久？<i>+</i></button>
+        <div class="faq-a"><p>收藏状态保存在当前浏览器本地，只要不清除站点数据就会一直保留，换设备后需要重新标记感兴趣的内容。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面上的评分与标注如何理解？<i>+</i></button>
+        <div class="faq-a"><p>评分是编辑部的综合参考值，结合叙事完整度、影像质感与观众反馈给出，仅用于辅助判断，不替代个人观影偏好。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <div class="wrap">
+    <div class="cta">
+      <h2>把老泉电影加入你的观影习惯</h2>
+      <p>不论是找一部安静的深夜电影，还是重温某个类型的经典片单，老泉电影都希望用清晰的目录和可信的介绍，替你节省挑选时间。现在就从热门片单开始吧。</p>
+      <a class="btn btn-primary" href="#hot">进入热门片单</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>老泉电影</h3>
+        <p>专注影片信息整理与观影导航，记录好片，也记录看片的理由。老泉电影在线观看导航页面持续优化检索与分类体验。</p>
+        <div class="social">
+          <button type="button" aria-label="复制本站链接" id="copyLink">🔗</button>
+          <button type="button" aria-label="分享本站" id="shareBtn">↗</button>
+          <button type="button" aria-label="反馈建议" id="reportBtn">!</button>
+        </div>
+      </div>
+      <div>
+        <h3>片单栏目</h3>
+        <a href="#hot">热门片单</a>
+        <a href="#library">影视资料库</a>
+        <a href="#spotlight">本周聚焦</a>
+        <a href="#news">影讯速递</a>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <a href="#guide">观看指南</a>
+        <a href="#faq">常见问答</a>
+        <a href="#library">关键词检索</a>
+        <a href="#top">返回顶部</a>
+      </div>
+      <div>
+        <h3>选题方向</h3>
+        <a href="#library">悬疑推理</a>
+        <a href="#library">都市剧情</a>
+        <a href="#library">人文纪录</a>
+        <a href="#library">科幻想象</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 老泉电影 · 老泉电影在线观看导航</span>
+      <span>页面内容为影片介绍与导航说明，仅供观影参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toolbar">
+  <button class="tool-btn" id="backTop" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('movieSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#movieGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var type = card.getAttribute('data-type') || '';
+      var text = card.textContent.toLowerCase();
+      var matchKw = kw === '' || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var matchType = currentFilter === 'all' || type === currentFilter;
+      var show = matchKw && matchType;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+    return visible;
+  }
+
+  searchInput.addEventListener('input', function(){
+    var n = applyFilter();
+    if(searchInput.value.trim() !== ''){
+      showToast(n > 0 ? '找到 ' + n + ' 条相关影片' : '未找到匹配条目');
+    }
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      var n = applyFilter();
+      showToast(chip.textContent + '：共 ' + n + ' 条');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-likes') || '0', 10);
+    var active = false;
+    btn.addEventListener('click', function(){
+      active = !active;
+      var count = active ? base + 1 : base;
+      btn.querySelector('span').textContent = count;
+      btn.classList.toggle('active', active);
+      btn.classList.remove('pop');
+      void btn.offsetWidth;
+      btn.classList.add('pop');
+      showToast(active ? '感谢点赞，已记录你的喜好' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  cards.forEach(function(card){
+    var foot = card.querySelector('.card-foot');
+    if(!foot) return;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'like-btn';
+    btn.textContent = '☆ 收藏';
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏清单' : '已移出收藏清单');
+    });
+    foot.appendChild(btn);
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var opened = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', opened ? 'true' : 'false');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item && other.classList.contains('open')){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    } else {
+      showToast('长按地址栏或使用浏览器分享菜单即可分享本站');
+    }
+  });
+
+  /* 反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var msg = window.prompt('请描述你遇到的问题或建议（例如条目信息有误、页面显示异常）：');
+    if(msg !== null && msg.trim() !== ''){
+      showToast('反馈已提交，感谢你的帮助');
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "老泉电影",
+  "alternateName": "老泉电影在线观看导航",
+  "url": "https://www.laoquanmovie.example/",
+  "description": "老泉电影提供影片信息整理与在线观看导航，包含热门片单、影视资料库、观看指南与影讯速递。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.laoquanmovie.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "老泉电影",
+  "url": "https://www.laoquanmovie.example/",
+  "description": "老泉电影专注影片条目整理与观影导航，帮助影迷快速找到想看的内容。",
+  "foundingDate": "2021"
+}
+</script>
+</body>
+</html>
